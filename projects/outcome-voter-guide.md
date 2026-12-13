@@ -1,0 +1,70 @@
+---
+kind: project
+title: Outcome-first voter guide
+status: idea
+owner: Michael Knepprath
+date: 2026-12-13
+---
+
+# Outcome-first voter guide
+
+An app that starts from the policy outcomes a voter cares about, not from a party or a list of issue stances. Onboarding asks which outcomes matter; the app then walks a path from each outcome to the evidence on what moves it, the real proposals that would, who backs and opposes them, and what is on the voter's own ballot, local races included ([owner's description](../evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md)).
+
+## Problem
+
+Voting is often driven by team loyalty, which the owner calls "sports mentality", more than by what policies do ([owner's description](../evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md)). Political scientists make a similar argument: Achen and Bartels (*Democracy for Realists*, 2016) and Mason (*Uncivil Agreement*, 2018) find that party choice follows group identity and positions follow party (recalled, not checked).
+
+Existing tools ask for stances, not outcomes. Issue quizzes such as iSideWith match answers to candidates; sample-ballot tools such as Ballotpedia and BallotReady list who is running (recalled, not checked). Neither links a choice to evidence on what it does.
+
+## Goal
+
+A voter who picks outcomes gets, for each race on their ballot, what each candidate or measure would do to those outcomes, with every claim linked to its source.
+
+## Model
+
+Carried over from a working prototype, a private record kept for one person:
+
+| Layer | Holds |
+| --- | --- |
+| Policy | A question, the outcomes that answer it, options, where evidence stops and values start, the strongest case against |
+| Evidence | Research, data, primary documents (bill text, roll calls), commentary; append-only, sourced |
+| Landscape | Real proposals (bills, laws, ballot measures, platform planks) and actors (parties, officials, organizations), each side backed by a sourced vote, sponsorship or statement |
+| Decision | The user's own positions, stated or inferred, kept apart |
+
+Alignment with each actor is computed from proposals, as counts of agreement and disagreement, never a single score and never asserted.
+
+## Where it adds the most
+
+A party label already predicts many federal votes. The 2022 DISCLOSE Act cloture vote split 49-49 exactly by party ([Senate roll call 346](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00346.xml)), so for those races an outcome path may only confirm the team vote. It adds information where the label doesn't:
+
+1. Primaries: candidates share a party. On the 2025 Laken Riley Act, 12 Democratic senators voted with every Republican ([Senate roll call 7](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml)).
+2. Local races, many formally nonpartisan or settled inside one party.
+3. Factions that cut across party lines.
+
+## Constraints
+
+- **Local ballot data.** Ballots by address come from commercial providers (Ballotpedia, BallotReady, Democracy Works). Google's free Civic Information representatives lookup was shut down in 2025 (recalled, not checked). Local candidates rarely have voting records, so their sides rest on questionnaires and statements, weaker evidence.
+- **Evidence doesn't scale on its own.** In the prototype each proposal took retrieval of primary sources. Coverage of every local race needs editors or automated sourcing with review.
+- **Framing.** Which outcomes are offered, what they are called and what counts as the strongest case against have to read as fair to users who disagree. In the prototype, titles named after culture-war topics were found to carry one side's framing and were changed.
+- **Outcomes don't settle values.** Two users who pick the same outcome can still disagree on the trade-off. The app shows effects on chosen outcomes; it does not tell users how to vote.
+- **Privacy.** A user's positions and address are sensitive; stored per user, never shared.
+
+## Strongest case against
+
+Voter guides already reach people at ballot time, and few voters will walk an evidence path for dozens of races. Research on corrections finds people update specific beliefs but rarely their votes or their views of candidates (recalled, not checked). The app may serve mostly people who are already engaged. The prototype has one user, so it cannot show that outcome-first onboarding changes anyone's vote.
+
+## Scope
+
+- In: outcome picker onboarding; evidence paths per outcome; proposals and actors with sourced sides; ballot lookup by address; per-user positions and computed alignment.
+- Out, for now: endorsements or recommendations; candidate scores; any user-generated evidence without review.
+
+## Open questions
+
+- Which ballot data provider, and its terms and cost.
+- How evidence for local races is sourced and reviewed.
+- Who decides the outcome list, and how disputes over framing are settled.
+- Whether to test first on primaries and local races only, where the case above is strongest.
+
+## Status
+
+Idea, 2026-12-13. Nothing built beyond the private prototype record, which is not linked here because it holds the owner's own political positions.

@@ -386,6 +386,20 @@
     ]
   },
   {
+    "path": "evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md",
+    "kind": "feedback",
+    "layer": "evidence",
+    "title": "Owner describes an outcome-first voter app",
+    "date": "2026-12-13",
+    "source": "Michael Knepprath, Claude Code conversation, 2026-12-13",
+    "projects": [
+      "outcome-voter-guide"
+    ],
+    "backlinks": [
+      "projects/outcome-voter-guide.md"
+    ]
+  },
+  {
     "path": "evidence/observations/2026-10-16-alamo-drafthouse-schedule-json.md",
     "kind": "observation",
     "layer": "evidence",
@@ -1022,6 +1036,19 @@
     "backlinks": [
       "evidence/feedback/2026-10-16-owner-confirms-project-statuses.md",
       "evidence/observations/2026-10-16-repository-activity.md"
+    ]
+  },
+  {
+    "path": "projects/outcome-voter-guide.md",
+    "kind": "project",
+    "layer": "project",
+    "title": "Outcome-first voter guide",
+    "status": "idea",
+    "owner": "Michael Knepprath",
+    "date": "2026-12-13",
+    "projects": [],
+    "backlinks": [
+      "evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md"
     ]
   },
   {
