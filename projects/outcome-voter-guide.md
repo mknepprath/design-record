@@ -58,6 +58,14 @@ Voter guides already reach people at ballot time, and few voters will walk an ev
 - In: outcome picker onboarding; evidence paths per outcome; proposals and actors with sourced sides; ballot lookup by address; per-user positions and computed alignment.
 - Out, for now: endorsements or recommendations; candidate scores; any user-generated evidence without review.
 
+## Later
+
+From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md)):
+
+- **Sectioning is framing.** Listing abortion beside health coverage instead of under health is itself a position. Candidate fix: section by outcome domain (health, safety, cost, rights) rather than by issue name, so an issue's outcomes can sit in several domains. Any grouping frames; this one at least follows the outcomes the user picked.
+- **A social and organizing layer.** Discussion anchored to a proposal or a piece of evidence rather than open feeds, and organizing around a shared ask: for example, how many people in a district contacted their member about a bill this week. Political views are sensitive data; this needs privacy and moderation designed in before launch.
+- **Dollars.** Each policy area as a share of federal spending (defense against health, for example), cost estimates on proposals, and a personal estimate of what a user pays in federal taxes and where it goes. Sources to check: OMB historical tables of outlays by function and CBO cost estimates (not yet retrieved). Caveats: deficit spending means taxes don't cover outlays, and payroll taxes are tied to Social Security and Medicare.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.

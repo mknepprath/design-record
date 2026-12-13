@@ -29,3 +29,7 @@ Then: "write it up in the design record".
 > i think there's an obvious buzzy way tot do this, but i want the practical useufl solutoin
 
 > also "outcomes you care abuot" being a whoel separate page when i have to check something then navigate my way out to browse it is very awkward
+
+## 2026-12-13: added, after TestFlight build 2
+
+> i will note that even how we frame/section these things can impact perception of them - for instnace abortion not being under healthcare. goal eventually woudl be to have this be a social network platform that provides points of disucssion and potentially evne a point of organizing for policy goals. would also be interestedi (as an aside) in dollar amounts being tied to things, like military spending as a part of the pie vs healthcare as a part of the pie, potentially giving your preferences a earn/spend estimate
