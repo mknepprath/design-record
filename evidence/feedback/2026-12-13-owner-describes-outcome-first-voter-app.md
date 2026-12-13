@@ -47,3 +47,5 @@ Then: "write it up in the design record".
 > that shoudl be overwritable if they're poorly written
 
 > we don't need to copy lily-dex-api's setup. but you take my point. and run with it.
+
+> so idk if this still feels backwards - like i want to say i support rail in ohio and hten have it tell me whihc policies fall in line rather than having to process policy and support/not speicifc policies that may include provisions that are out of band for what i want.

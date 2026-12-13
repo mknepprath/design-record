@@ -69,6 +69,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **Self-maintaining data.** Built in build 7. A script finds current-Congress bills from GPO bill status, matching both the policy area and a subject tag to an outcome, and drops spending packages and housekeeping bills. It shows official CRS summaries, actions, cosponsors and passage votes, and features at most three per outcome. A hand-edited overrides file can hide or rewrite any bill. Apple's on-device model writes plain-language versions, labelled, with the official text beside them. A weekly job on the owner's Mac rebuilds, tests, and ships a TestFlight build only when bills changed. There is no server; a remote URL hook exists if one is added. First run: 154 bills, some still loosely matched (for example a changing-table bill under rail service).
 
+- **Goals first, proposals sorted.** Build 9. The user sets a direction for each chosen outcome. Each proposal lists its effects on outcomes, labelled by design (what the text does), measured, or stated aim. Proposals whose effects all match the user's goals are treated as supported, and those that all oppose them as opposed. Only proposals that pull both ways are asked about, as tradeoffs. Effects on outcomes the user didn't pick show as "also". Found bills have no effects yet, so they are listed but not sorted; overrides can add effects.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.
