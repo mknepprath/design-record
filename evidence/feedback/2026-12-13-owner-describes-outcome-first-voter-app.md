@@ -15,3 +15,7 @@ Two messages, quoted as written, after working on a private record that maps pol
 > i mean this just sound liek a very practicical application of something that is often fuzzied by sports mentality
 
 Then: "write it up in the design record".
+
+## 2026-12-13: added
+
+> yeah, this should be a separate project from the policy record one which should be private fr. ok, build out the app, get a testflight out for it

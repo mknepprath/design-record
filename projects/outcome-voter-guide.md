@@ -1,7 +1,7 @@
 ---
 kind: project
 title: Outcome-first voter guide
-status: idea
+status: active
 owner: Michael Knepprath
 date: 2026-12-13
 ---
@@ -65,6 +65,20 @@ Voter guides already reach people at ballot time, and few voters will walk an ev
 - Who decides the outcome list, and how disputes over framing are settled.
 - Whether to test first on primaries and local races only, where the case above is strongest.
 
+## Private documents
+
+The repo is private; these links work for collaborators only.
+
+- [Ballot Path repo](https://github.com/mknepprath/ballot-path): the iOS app, its content file and the seed builder
+
 ## Status
 
-Idea, 2026-12-13. Nothing built beyond the private prototype record, which is not linked here because it holds the owner's own political positions.
+Started 2026-12-13 as Ballot Path, an iOS app ([owner's request](../evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md)). Kept separate from the private prototype record, which is not linked here because it holds the owner's own political positions.
+
+Built in the first version:
+
+- Onboarding: pick outcomes, then location (device location or a typed address, geocoded on the device; only coordinates go to the US Census geocoder for districts).
+- Five policies, 16 outcomes, 16 evidence items and 12 proposals, each linking its source; member votes and sponsorships from 10 roll calls and 4 bill status records.
+- The user's members of Congress (from the congress-legislators dataset) with their recorded votes, and agreement counts against the user's own stances, stored on the device.
+
+Not covered: state and local races, which need a ballot data provider. Six unit tests pass in the simulator; the officials screen and location lookup have not been checked on a device.
