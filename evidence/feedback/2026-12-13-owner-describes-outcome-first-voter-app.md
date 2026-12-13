@@ -45,3 +45,5 @@ Then: "write it up in the design record".
 > i know apple has llm features we could leverage to fill in the copy gaps
 
 > that shoudl be overwritable if they're poorly written
+
+> we don't need to copy lily-dex-api's setup. but you take my point. and run with it.
