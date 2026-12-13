@@ -37,3 +37,5 @@ Then: "write it up in the design record".
 > fair, it would all have to be anonymous collection i suppose. which makes hte organization part difficult. i guess social in that it gives a metric and a way to converse in person, not online organizing
 
 > organizgin by outcome does feel much more in line with the initial misison statemnet
+
+> so now it says "Your path" but it's not givgin me a path or overview, it's just a list of topics
