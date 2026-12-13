@@ -31,7 +31,7 @@ Carried over from a working prototype, a private record kept for one person:
 | Landscape | Real proposals (bills, laws, ballot measures, platform planks) and actors (parties, officials, organizations), each side backed by a sourced vote, sponsorship or statement |
 | Decision | The user's own positions, stated or inferred, kept apart |
 
-Alignment with each actor is computed from proposals, as counts of agreement and disagreement, never a single score and never asserted.
+Build 1 computed agreement counts per party and official. The owner wanted levers instead: "I want x policy, here are the levers available to me" ([owner's feedback](../evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md)). From build 2 the app shows, for each proposal the user takes a side on, which of their officials can act, their recorded side, a concrete ask that depends on where the proposal stands (cosponsor an introduced bill, protect or repeal an enacted law, reverse an executive action through funding), and a call, contact form and script. Party alignment is not shown.
 
 ## Where it adds the most
 
@@ -79,6 +79,7 @@ Built in the first version:
 
 - Onboarding: pick outcomes, then location (device location or a typed address, geocoded on the device; only coordinates go to the US Census geocoder for districts).
 - Five policies, 16 outcomes, 16 evidence items and 12 proposals, each linking its source; member votes and sponsorships from 10 roll calls and 4 bill status records.
-- The user's members of Congress (from the congress-legislators dataset) with their recorded votes, and agreement counts against the user's own stances, stored on the device.
+- The user's members of Congress (from the congress-legislators dataset) with their recorded votes.
+- Build 2: onboarding picks topics as bubbles that open into outcome chips, then asks for quick takes on proposals with names and parties hidden; a Levers tab replaces agreement counts; outcomes are toggled in place on the path.
 
-Not covered: state and local races, which need a ballot data provider. Six unit tests pass in the simulator; the officials screen and location lookup have not been checked on a device.
+Not covered: state and local races, which need a ballot data provider. Eight unit tests pass in the simulator; screens were checked by screenshot in the simulator, with live member data for a test location. Not yet checked on a device: the location prompt, calling and contact links.
