@@ -35,3 +35,5 @@ Then: "write it up in the design record".
 > i will note that even how we frame/section these things can impact perception of them - for instnace abortion not being under healthcare. goal eventually woudl be to have this be a social network platform that provides points of disucssion and potentially evne a point of organizing for policy goals. would also be interestedi (as an aside) in dollar amounts being tied to things, like military spending as a part of the pie vs healthcare as a part of the pie, potentially giving your preferences a earn/spend estimate
 
 > fair, it would all have to be anonymous collection i suppose. which makes hte organization part difficult. i guess social in that it gives a metric and a way to converse in person, not online organizing
+
+> organizgin by outcome does feel much more in line with the initial misison statemnet
