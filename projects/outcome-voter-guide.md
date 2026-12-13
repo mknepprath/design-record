@@ -71,6 +71,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **Goals first, proposals sorted.** Build 9. The user sets a direction for each chosen outcome. Each proposal lists its effects on outcomes, labelled by design (what the text does), measured, or stated aim. Proposals whose effects all match the user's goals are treated as supported, and those that all oppose them as opposed. Only proposals that pull both ways are asked about, as tradeoffs. Effects on outcomes the user didn't pick show as "also". Found bills have no effects yet, so they are listed but not sorted; overrides can add effects.
 
+- **State levers and drafted effects.** Build 10. Current state legislators for every state come from the Open States people dataset (public domain, no key) and are matched to the user's Census state districts, so state decisions get call and write levers. A hand-written Ohio rail proposal (the 3C+D line) carries its own ask. Found bills get effects drafted by a local model (Ollama on the owner's Mac) from the official summary only; each effect must quote the summary word for word or it is dropped. The first run drafted 70 effects on 66 bills with visible errors (a border-penalties bill marked as raising unauthorized entry), so drafts do not sort anything until the user confirms them on the bill's page. State bills and state votes are still missing; those need the Open States API key.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.
