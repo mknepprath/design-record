@@ -39,3 +39,9 @@ Then: "write it up in the design record".
 > organizgin by outcome does feel much more in line with the initial misison statemnet
 
 > so now it says "Your path" but it's not givgin me a path or overview, it's just a list of topics
+
+> the beauty of lily dex is it's basically self-maintaining (dex app, codebase on this machine) - i'm looking for that here, ideally
+
+> i know apple has llm features we could leverage to fill in the copy gaps
+
+> that shoudl be overwritable if they're poorly written
