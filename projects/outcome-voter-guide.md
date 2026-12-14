@@ -75,6 +75,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **Asks only on pending decisions.** Build 11, after the owner questioned an ask to protect the 2021 infrastructure law from repeal when no repeal was moving. Settled laws, finished executive actions and bills that died in a past Congress get no ask; a settled law can name the pending bill that now decides the same thing (the 2021 law points to H.R. 8870, whose summary says the prior authorization expired September 30, 2026). Ohio state bills come from the Open States API with the owner's key, for Ohio only because of the free tier's limits.
 
+- **Conformance gate.** Build 12. `docs/INVARIANTS.md` in the app repo lists rules the built data must meet, each tied to the incident that prompted it where there was one; `tools/conformance.py` checks them and the weekly job ships nothing when one fails. Its first run found two real defects: the featured-bill cap let seven bills through for one outcome, and vote records pointed at hidden bills. Also: state bills rotate through two extra states a week beside Ohio; settled laws list pending bills whose official summaries name them; draft reviews can be exported from the phone and merged into the build.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.

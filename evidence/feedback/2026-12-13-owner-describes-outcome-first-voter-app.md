@@ -57,3 +57,5 @@ Then: "write it up in the design record".
 > if i tap on Health or Life and family, both get selected. other wizard options work as expected
 
 > it seems like i get ask to support "enacted" policy - is that something we hsould be asking people to do? in this case "ask bernie moreno to protect the infrastructure investment and jobs act from repeal and from funding cuts" - is that on the board?
+
+> continue on gaps. conformance doc updates hsould happen too
