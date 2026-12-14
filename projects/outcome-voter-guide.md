@@ -81,6 +81,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **Tighter bill matching.** Build 14. Library of Congress subject tags put voter ID and D.C. statehood under campaign finance and Medicare benefit bills under health coverage. Those outcomes now also require a term in the bill's summary; found bills fell from 161 to 140 (coverage 47 to 17, donors' influence 12 to 4). The new conformance rule caught one more misfiled bill on its first run.
 
+- **Shared aims, judged by research.** Build 15, after the owner pointed out that nobody picks "crime up", so a direction picker there implies an endorsement the evidence doesn't give. Outcomes nearly everyone wants moving one way (crime, infant and maternal deaths, medical debt, coverage, unintended pregnancy) no longer ask for a goal. For crime and deaths, a bill's stated aim doesn't count: bills are tagged by kind of measure (more police, longer sentences, pretrial detention, measures aimed at immigrants) and judged by published research on that kind of measure. The research cuts both ways: more officers cut homicides, while longer sentences, pretrial detention and immigrant-focused measures have not been shown to lower crime. Goal-first sorting stays for outcomes where people want opposite directions, such as rail service and the number of abortions.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.

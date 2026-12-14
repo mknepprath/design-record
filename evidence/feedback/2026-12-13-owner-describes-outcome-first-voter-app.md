@@ -61,3 +61,7 @@ Then: "write it up in the design record".
 > continue on gaps. conformance doc updates hsould happen too
 
 > continue
+
+> ok i will say having the options be "Up" or "Down" for crime rate is decidely worse than asking me eto suppoort or not policies + tell me who voted which way on them. who in their rigth mind says yes to crime rate "Up" somehwo implying one should support the Laken Rieley Act
+
+> crime is an intersting case where the stated goal is not in line with the resarhed result, and obv we'd want to go with the latter for such policy
