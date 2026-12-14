@@ -73,6 +73,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **State levers and drafted effects.** Build 10. Current state legislators for every state come from the Open States people dataset (public domain, no key) and are matched to the user's Census state districts, so state decisions get call and write levers. A hand-written Ohio rail proposal (the 3C+D line) carries its own ask. Found bills get effects drafted by a local model (Ollama on the owner's Mac) from the official summary only; each effect must quote the summary word for word or it is dropped. The first run drafted 70 effects on 66 bills with visible errors (a border-penalties bill marked as raising unauthorized entry), so drafts do not sort anything until the user confirms them on the bill's page. State bills and state votes are still missing; those need the Open States API key.
 
+- **Asks only on pending decisions.** Build 11, after the owner questioned an ask to protect the 2021 infrastructure law from repeal when no repeal was moving. Settled laws, finished executive actions and bills that died in a past Congress get no ask; a settled law can name the pending bill that now decides the same thing (the 2021 law points to H.R. 8870, whose summary says the prior authorization expired September 30, 2026). Ohio state bills come from the Open States API with the owner's key, for Ohio only because of the free tier's limits.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.
