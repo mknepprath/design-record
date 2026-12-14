@@ -79,6 +79,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **First unattended run.** The weekly job, started through launchd rather than a shell, fetched data, drafted 19 new effects with the local model, passed conformance and tests, committed and uploaded build 13 on 2026-12-13. It missed one generated project file in its commit; fixed. Hand-written claims (87) are now listed for review in the app repo's `docs/REVIEW.md`, sensitive outcomes first.
 
+- **Tighter bill matching.** Build 14. Library of Congress subject tags put voter ID and D.C. statehood under campaign finance and Medicare benefit bills under health coverage. Those outcomes now also require a term in the bill's summary; found bills fell from 161 to 140 (coverage 47 to 17, donors' influence 12 to 4). The new conformance rule caught one more misfiled bill on its first run.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.
