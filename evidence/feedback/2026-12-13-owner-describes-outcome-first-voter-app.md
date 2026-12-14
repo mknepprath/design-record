@@ -65,3 +65,13 @@ Then: "write it up in the design record".
 > ok i will say having the options be "Up" or "Down" for crime rate is decidely worse than asking me eto suppoort or not policies + tell me who voted which way on them. who in their rigth mind says yes to crime rate "Up" somehwo implying one should support the Laken Rieley Act
 
 > crime is an intersting case where the stated goal is not in line with the resarhed result, and obv we'd want to go with the latter for such policy
+
+> i'm confused by step 3 section fo "Crime rate" saying "What works" with Laken Riley act as one of the items underneath, explain
+
+> how do we do this using the data so everything is dynamic and updates without my intervention as new policy apeasrs
+
+> when i tap on details, votes and backers under the c3+d policy, it doens't go anywheree
+
+> i notice no record of this in the design-records repo yet
+
+Between the last two of these, the owner also asked how the app could strengthen working people's bargaining power, and asked that who gains and who pays be the lens applied to every issue rather than a separate topic. Those messages are summarized rather than quoted because they state the owner's own political position, which this public record leaves out.

@@ -83,12 +83,28 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 
 - **Shared aims, judged by research.** Build 15, after the owner pointed out that nobody picks "crime up", so a direction picker there implies an endorsement the evidence doesn't give. Outcomes nearly everyone wants moving one way (crime, infant and maternal deaths, medical debt, coverage, unintended pregnancy) no longer ask for a goal. For crime and deaths, a bill's stated aim doesn't count: bills are tagged by kind of measure (more police, longer sentences, pretrial detention, measures aimed at immigrants) and judged by published research on that kind of measure. The research cuts both ways: more officers cut homicides, while longer sentences, pretrial detention and immigrant-focused measures have not been shown to lower crime. Goal-first sorting stays for outcomes where people want opposite directions, such as rail service and the number of abortions.
 
+- **Verdict labels, not a verdict heading.** Build 16. The crime card's third step was titled "What works" while every bill under it was marked "not shown to work", and the owner read the heading as vouching for them. The step is now "What's proposed", with bills grouped under labels that state the verdict: shown to help, shown to hurt, pulls both ways, not shown to work.
+- **Details link fixed.** Build 17. "Details, votes and backers" did nothing from the Levers tab: that tab's navigation path held only proposal ids, so pushing a whole proposal failed silently. Found by the owner on the Ohio rail proposal; it affected every lever page opened from that tab. A goals section headed "Against your goals" also showed matches in green; it is now "How it fits your goals". No automated test covers navigation yet.
+
+## Proposed: who gains, who pays
+
+Not built. The owner asked for a lens applied to every proposal rather than a separate labor topic, kept current without hand upkeep. The proposed design, with what each source was checked to provide on 2026-12-14:
+
+1. Every bill is tagged by kind of measure (tax rates, Medicaid eligibility, tax credits, tariffs, minimum wage, organizing rights, non-compete agreements) from its Library of Congress subject tags and summary, as crime bills are now.
+2. Each kind of measure carries a researched answer to who gains and who pays, with primary sources, written once and reviewed. Bills inherit it, labeled "bills like this", not "this bill".
+3. Official numbers attach when they exist. The bill status files already downloaded link a CBO cost estimate for 1,182 of 17,330 bills; those estimate budget cost, not distribution. Distributional tables exist mainly for major tax and budget bills.
+4. Federal rules become levers with deadlines. The Federal Register API needs no key and returned 1,168 proposed Labor Department rules with comment deadlines.
+5. An optional setting weighs every proposal by its effect on working people; off by default.
+
+The case against, kept with the design: a class lens can flatten issues that are not mainly economic to the people who care about them, such as abortion; and most bills will show "not estimated" because official distributional estimates are rare outside budget bills.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.
 - How evidence for local races is sourced and reviewed.
 - Who decides the outcome list, and how disputes over framing are settled.
 - Whether to test first on primaries and local races only, where the case above is strongest.
+- Whether "who gains, who pays" ships as an optional weighting or as the default framing for everyone, and how the app keeps the trust of users who do not share that framing.
 
 ## Private documents
 
