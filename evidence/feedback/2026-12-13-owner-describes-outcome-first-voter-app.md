@@ -75,3 +75,5 @@ Then: "write it up in the design record".
 > i notice no record of this in the design-records repo yet
 
 Between the last two of these, the owner also asked how the app could strengthen working people's bargaining power, and asked that who gains and who pays be the lens applied to every issue rather than a separate topic. Those messages are summarized rather than quoted because they state the owner's own political position, which this public record leaves out.
+
+> i'm notcing that bill summaries load in but hten the text will change after a second or dtwo when i'm lookign at it
