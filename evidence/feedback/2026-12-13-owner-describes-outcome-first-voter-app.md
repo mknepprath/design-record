@@ -81,3 +81,7 @@ Between the last two of these, the owner also asked how the app could strengthen
 > how is list order prioritized on the main view and levers view
 
 > do the suggested ordering
+
+On 2026-12-14, about the onboarding screen titled "Which way?" when every chosen outcome had a shared aim:
+
+> Confusing to ask which way on this screen when none actually give an option
