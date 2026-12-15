@@ -101,12 +101,46 @@ Not built. The owner asked for a lens applied to every proposal rather than a se
 
 The case against, kept with the design: a class lens can flatten issues that are not mainly economic to the people who care about them, such as abortion; and most bills will show "not estimated" because official distributional estimates are rare outside budget bills.
 
+## Assessment, 2026-12-14
+
+Asked for by the owner ([request](../evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md)). A working prototype with no measured impact yet: one TestFlight user and no reviewed claims ([content and review state](../evidence/observations/2026-12-14-ballot-path-content-and-review-state.md)).
+
+Working:
+
+- Data refreshes weekly without hand upkeep: 140 federal bills and 23 state bills across 5 states. The first unattended run shipped a build on 2026-12-13, behind a conformance gate.
+- Asks are made only on pending decisions, aimed at the user's members not yet on their side, and ordered by closeness to a vote.
+- Shared aims replace loaded Up/Down choices, and crime is judged by research rather than by stated aim.
+
+Limiting effectiveness, in order of weight:
+
+1. Judgments are mostly unchecked. 62 of 63 federal bill effects are local-model drafts, and none of the 108 claims in the review sheet are marked reviewed. Fit labels are the core output.
+2. The research base is thin: 21 evidence items and 4 mechanisms, all on crime.
+3. Coverage is narrow: 16 outcomes, nothing on ballot measures, local government or agency rules.
+4. No outcome measure. Whether an ask happened or moved a member is not recorded beyond a self-reported count.
+5. No reach beyond the owner.
+
+Potential impact, if those are addressed:
+
+- Individual: modest. Congressional staff surveys by the Congressional Management Foundation rank personalized constituent contact high and form contact low (recalled, not checked). The app gives a targeted ask but not a personal message.
+- Aggregate: depends on organized volume. Scattered individual contact rarely moves a vote; the case rests on many users focused on persuadable members, or on adoption by an organization that already has members.
+- How users judge bills: possibly the most lasting effect, and untested.
+
+Case against: low-friction civic tools tend to draw people who are already engaged, and impersonal nudges have shown small effects in turnout and contact research (recalled, not checked). An app that looks neutral but rests on unreviewed model drafts could mislead with more authority than a partisan guide, and the weekly pipeline would spread unchecked judgments faster.
+
+What would change this, highest leverage first:
+
+1. Review the 108 claims and gate the bill drafts on review.
+2. Test with 5 to 10 people outside the project, to see whether anyone completes an ask.
+3. Pilot with one organization that has members in a few districts.
+4. Add research-backed mechanisms beyond crime, starting with coverage and wages.
+
 ## Open questions
 
 - Which ballot data provider, and its terms and cost.
 - How evidence for local races is sourced and reviewed.
 - Who decides the outcome list, and how disputes over framing are settled.
 - Whether to test first on primaries and local races only, where the case above is strongest.
+- Whether rail service should have a shared aim like coverage. Polls reported at 27 to 30% opposed to more federal rail funding, mostly over cost and who builds it ([polling](../evidence/observations/2026-12-14-passenger-rail-polling.md)); a shared aim cannot express opposition to one specific project.
 - Whether "who gains, who pays" ships as an optional weighting or as the default framing for everyone, and how the app keeps the trust of users who do not share that framing.
 
 ## Private documents

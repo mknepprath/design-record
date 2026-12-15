@@ -85,3 +85,9 @@ Between the last two of these, the owner also asked how the app could strengthen
 On 2026-12-14, about the onboarding screen titled "Which way?" when every chosen outcome had a shared aim:
 
 > Confusing to ask which way on this screen when none actually give an option
+
+Later on 2026-12-14, the owner asked what share of people oppose passenger rail, reacting to rail service having an Up/Down choice. The message is summarized rather than quoted because it states the owner's own view. Then:
+
+> Assess the effectiveness and potential impact of this app at this point
+
+> Ok update the design record for this

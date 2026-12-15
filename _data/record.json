@@ -824,6 +824,34 @@
     ]
   },
   {
+    "path": "evidence/observations/2026-12-14-ballot-path-content-and-review-state.md",
+    "kind": "observation",
+    "layer": "evidence",
+    "title": "Ballot Path content and review state",
+    "date": "2026-12-14",
+    "source": "Python counts over the app's bundled JSON files and content folder in the private ballot-path repo at commit da07a13, 2026-12-14",
+    "projects": [
+      "outcome-voter-guide"
+    ],
+    "backlinks": [
+      "projects/outcome-voter-guide.md"
+    ]
+  },
+  {
+    "path": "evidence/observations/2026-12-14-passenger-rail-polling.md",
+    "kind": "observation",
+    "layer": "evidence",
+    "title": "Polling on passenger and high-speed rail",
+    "date": "2026-12-14",
+    "source": "Web search results and the pages they summarize, read 2026-12-14",
+    "projects": [
+      "outcome-voter-guide"
+    ],
+    "backlinks": [
+      "projects/outcome-voter-guide.md"
+    ]
+  },
+  {
     "path": "glossary/padding.md",
     "kind": "glossary",
     "layer": "synthesis",
@@ -1048,7 +1076,9 @@
     "date": "2026-12-13",
     "projects": [],
     "backlinks": [
-      "evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md"
+      "evidence/feedback/2026-12-13-owner-describes-outcome-first-voter-app.md",
+      "evidence/observations/2026-12-14-ballot-path-content-and-review-state.md",
+      "evidence/observations/2026-12-14-passenger-rail-polling.md"
     ]
   },
   {
