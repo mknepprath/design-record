@@ -62,9 +62,15 @@ owner uses alone.
   row, so a channel does not become another unread inbox.
 - **Telegram is retained for `FLOOR_KINDS` alone**, so "Bishop is broken" has a
   path that does not depend on Slack.
-- **Channel creation and archival are excluded from the initial scope.** They
-  are external state change, which belongs behind `propose_action`, and
-  archival is destructive.
+- **Bishop may create a channel; it may not archive, rename or delete one.**
+  Slack grants all of those under one scope, `channels:manage`, and offers no
+  create-only scope, so the boundary is placed in which tools exist rather
+  than in the manifest. This follows the same pattern as Photos having no
+  delete tool and Todoist having no update tool, and is asserted by a test
+  rather than by a comment. Creation is not put behind `propose_action`: a
+  channel in a single-member workspace is visible immediately and undone in
+  two clicks, and adding low-stakes items to a queue where 19 of 32 proposals
+  already expire would make that queue worse at its job.
 
 The companion iOS app, `apns.js`, the `device_tokens` table and three APNs
 Keychain secrets are retired only after an approval has demonstrably landed
@@ -95,6 +101,12 @@ through Slack.
   DM to a workspace requires bounding it.
 - Thread-keyed sessions remove the 1-hour TTL and the collision between
   concurrent conversations.
+- Granting `channels:manage` means the installed app holds archive and rename
+  permission that no tool uses. A future tool could reach it, so the absence
+  test is the control, and removing that test is the thing to catch in review.
+- Reports route by subject to the project channel they concern; proposals and
+  Bishop's own failures go to one channel, so a pending decision queue is not
+  spread across fifteen places.
 - `proposal-approval-flow.md` in the project's memory asserts the opposite of
   what the record shows about which approval channel is reliable, and needs
   correcting independently of this decision.
