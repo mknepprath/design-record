@@ -21,3 +21,10 @@ Measured once, on 2026-12-14, by loading each bundled JSON file and counting its
 | Claims marked reviewed (`content/reviewed.json`) | 0: the file does not exist |
 
 All 4 mechanisms concern crime. The app has one TestFlight user, the owner; no other testers have been added.
+
+## Correction, 2026-12-14, later
+
+The 108 above is wrong. It came from `grep -c` over `docs/REVIEW.md` counting both heading lines and checklist lines. The sheet's own generator, `tools/review_sheet.py`, reported 96 claims at commit da07a13 and 102 at commit b06f2cf after six claims were added.
+
+Also not recorded above: drafted effects do not count toward a bill's fit until the user confirms them in the app (`countedEffects` in `BallotPath/Store.swift`). Unconfirmed drafts leave a bill unassessed rather than labeled.
+

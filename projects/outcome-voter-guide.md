@@ -89,6 +89,8 @@ From the owner, 2026-12-13 ([owner's feedback](../evidence/feedback/2026-12-13-o
 - **Ordered by what can be acted on.** Build 19. Lists had followed file order, so a settled law could sit above a bill heading for a vote. Proposals now sort by: pending with a lever not yet used; closeness to a vote (passed a chamber, then reported, then introduced); how many of the user's members are not yet on their side; most recent action. Settled laws sit in their own section on the Levers tab. Outcome cards with a step to take come first, and state legislators are ranked like members of Congress.
 - **No direction question without a choice.** Build 21. The "Which way?" onboarding step listed outcomes with a shared aim (crime, infant and maternal deaths, coverage) that have no Up/Down picker, so the screen asked a question it gave no way to answer. The step is now skipped when every chosen outcome has a shared aim. Otherwise the pickers come first and the shared ones sit under "Already set, nothing to choose". Build numbers are assigned at export, so the number on TestFlight can run ahead of the one in the project file.
 
+- **Coverage judged by research too.** Build 22, after the assessment above. Two measure types with peer-reviewed sources read in their PubMed or NBER abstracts on 2026-12-14: expanding Medicaid raises coverage (Courtemanche et al. 2017; Miller, Johnson and Wherry 2021), and Medicaid work requirements lower it without raising employment (Sommers et al. 2019 and 2020, Arkansas). Bills inherit them by matching terms; a first term list matched a bill that cuts funding for the expansion population, so the terms were narrowed until only the COVER Now Act (H.R. 608) matched. A research finding that repeats an effect a proposal already lists no longer shows twice. A third type, the enhanced ACA premium tax credits, was left out: the CBO letter it would rest on refused automated requests, so its figures could not be confirmed.
+
 ## Proposed: who gains, who pays
 
 Not built. The owner asked for a lens applied to every proposal rather than a separate labor topic, kept current without hand upkeep. The proposed design, with what each source was checked to provide on 2026-12-14:
@@ -113,8 +115,8 @@ Working:
 
 Limiting effectiveness, in order of weight:
 
-1. Judgments are mostly unchecked. 62 of 63 federal bill effects are local-model drafts, and none of the 108 claims in the review sheet are marked reviewed. Fit labels are the core output.
-2. The research base is thin: 21 evidence items and 4 mechanisms, all on crime.
+1. Judgments are mostly unchecked or missing. 62 of 63 federal bill effects are local-model drafts; they count only after the user confirms them, so most bills show as unassessed rather than mislabeled. None of the claims in the review sheet (96 at the time; first recorded here as 108, [corrected](../evidence/observations/2026-12-14-ballot-path-content-and-review-state.md)) are marked reviewed.
+2. The research base was thin: 21 evidence items and 4 mechanisms, all on crime. Coverage was added afterward (below).
 3. Coverage is narrow: 16 outcomes, nothing on ballot measures, local government or agency rules.
 4. No outcome measure. Whether an ask happened or moved a member is not recorded beyond a self-reported count.
 5. No reach beyond the owner.
@@ -129,7 +131,7 @@ Case against: low-friction civic tools tend to draw people who are already engag
 
 What would change this, highest leverage first:
 
-1. Review the 108 claims and gate the bill drafts on review.
+1. Review the claims in the review sheet. Bill drafts are already gated on the user confirming them.
 2. Test with 5 to 10 people outside the project, to see whether anyone completes an ask.
 3. Pilot with one organization that has members in a few districts.
 4. Add research-backed mechanisms beyond crime, starting with coverage and wages.
