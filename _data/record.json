@@ -255,7 +255,7 @@
     "layer": "decision",
     "ref": "ADR 0017",
     "title": "Move Bishop's operator interface to a dedicated Slack workspace",
-    "status": "proposed",
+    "status": "accepted",
     "owner": "Michael Knepprath",
     "date": "2026-12-15",
     "projects": [

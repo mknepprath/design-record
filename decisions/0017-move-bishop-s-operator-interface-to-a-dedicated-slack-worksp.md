@@ -2,7 +2,7 @@
 kind: adr
 number: 0017
 title: Move Bishop's operator interface to a dedicated Slack workspace
-status: proposed
+status: accepted
 owner: Michael Knepprath
 date: 2026-12-15
 projects: [bishop]
@@ -110,3 +110,32 @@ through Slack.
 - `proposal-approval-flow.md` in the project's memory asserts the opposite of
   what the record shows about which approval channel is reliable, and needs
   correcting independently of this decision.
+
+## As built, 2026-12-15
+
+Carried out the same day it was proposed, in `mknepprath/bishop`.
+
+- Slack app installed in `lilt.slack.com` over Socket Mode, on Node's own
+  WebSocket rather than a framework, so the project's dependency count is
+  unchanged at five.
+- Channels: `#bishop-hq` for proposals and Bishop's own failures, `#bishop-log`
+  for reports with no project, project channels by subject. Not `#bishop`:
+  Slack shares a namespace between @handles and #channels and the bot's handle
+  took the name.
+- Reports are routed by a subject matched against a closed vocabulary, and only
+  when exactly one destination matches; ambiguity falls back to `#bishop-log`.
+- Decisions are made by reacting to the message. Buttons exist but reactions
+  are the primary path, because they survive the Matrix bridge the operator
+  reads Slack through, and because the operator said plainly they would never
+  type a command. A reaction on a report acknowledges it, which is what keeps a
+  channel from becoming another unread inbox.
+- Telegram is narrowed to `FLOOR_KINDS`. This was held until the heartbeat
+  could detect a stalled Slack path (`staleUnpostedOutbox`) and report it over
+  Telegram, so that a broken Slack is distinguishable from a quiet week.
+- Channel creation is a tool; archive, rename and delete are not, though the
+  granted scope permits them. Asserted by test, not by comment.
+
+Not done: the iOS app, `apns.js`, the `device_tokens` table and the three APNs
+Keychain secrets are still in place. Their removal is gated on an approval
+landing through Slack, and no proposal has been raised since the adapter went
+live.
