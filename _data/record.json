@@ -250,6 +250,20 @@
     ]
   },
   {
+    "path": "decisions/0017-move-bishop-s-operator-interface-to-a-dedicated-slack-worksp.md",
+    "kind": "adr",
+    "layer": "decision",
+    "ref": "ADR 0017",
+    "title": "Move Bishop's operator interface to a dedicated Slack workspace",
+    "status": "proposed",
+    "owner": "Michael Knepprath",
+    "date": "2026-12-15",
+    "projects": [
+      "bishop"
+    ],
+    "backlinks": []
+  },
+  {
     "path": "evidence/feedback/2026-10-16-owner-confirms-project-statuses.md",
     "kind": "feedback",
     "layer": "evidence",
@@ -397,6 +411,20 @@
     ],
     "backlinks": [
       "projects/outcome-voter-guide.md"
+    ]
+  },
+  {
+    "path": "evidence/feedback/2026-12-15-owner-wants-bishop-moved-into-a-dedicated-slack-workspace.md",
+    "kind": "feedback",
+    "layer": "evidence",
+    "title": "Owner wants Bishop moved into a dedicated Slack workspace",
+    "date": "2026-12-15",
+    "source": "Michael Knepprath, 2026-12-15",
+    "projects": [
+      "bishop"
+    ],
+    "backlinks": [
+      "decisions/0017-move-bishop-s-operator-interface-to-a-dedicated-slack-worksp.md"
     ]
   },
   {
@@ -852,6 +880,20 @@
     ]
   },
   {
+    "path": "evidence/observations/2026-12-15-bishop-approval-and-outbox-delivery-paths-measured.md",
+    "kind": "observation",
+    "layer": "evidence",
+    "title": "Bishop approval and outbox delivery paths, measured",
+    "date": "2026-12-15",
+    "source": "queries against ~/.bishop/observability.db, 2026-12-15",
+    "projects": [
+      "bishop"
+    ],
+    "backlinks": [
+      "decisions/0017-move-bishop-s-operator-interface-to-a-dedicated-slack-worksp.md"
+    ]
+  },
+  {
     "path": "glossary/padding.md",
     "kind": "glossary",
     "layer": "synthesis",
@@ -900,8 +942,11 @@
     "date": "2026-10-16",
     "projects": [],
     "backlinks": [
+      "decisions/0017-move-bishop-s-operator-interface-to-a-dedicated-slack-worksp.md",
+      "evidence/feedback/2026-12-15-owner-wants-bishop-moved-into-a-dedicated-slack-workspace.md",
       "evidence/observations/2026-10-16-claude-code-memory-notes-on-projects.md",
-      "evidence/observations/2026-10-16-repository-activity.md"
+      "evidence/observations/2026-10-16-repository-activity.md",
+      "evidence/observations/2026-12-15-bishop-approval-and-outbox-delivery-paths-measured.md"
     ]
   },
   {
