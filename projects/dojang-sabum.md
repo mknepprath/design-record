@@ -1,12 +1,12 @@
 ---
 kind: project
-title: Dojo Sensei
+title: Dojang Sabum
 status: idea
 owner: Michael Knepprath
 date: 2026-12-15
 ---
 
-# Dojo Sensei
+# Dojang Sabum
 
 A top-down iOS pixel game, built with Swift and SpriteKit. The player is a black belt instructor running a taekwondo class: issuing commands to lower-belt students and managing the flow of a full session.
 
@@ -142,7 +142,7 @@ Students pass or fail based on class quality. A pass promotes the student to the
 
 ## Meta and progression
 
-- **Dojo growth:** more students and harder belt levels over time.
+- **Dojang growth:** more students and harder belt levels over time.
 - **Commands:** new command types unlock.
 - **Tournament mode:** named in the concept; its format is not designed.
 
@@ -158,8 +158,8 @@ Proposed order:
 
 ## Visual design
 
-- Top-down view of the dojo floor.
-- Students stand in rows, the traditional dojo formation.
+- Top-down view of the dojang floor.
+- Students stand in rows, the traditional dojang formation.
 - Each student sprite has a belt-colored outline.
 - Kicks, stances and patterns are animated, and visibly in or out of sync.
 
@@ -193,7 +193,7 @@ Proposed structure:
 
 ## Scope
 
-- In: the six class phases, student ranks and morale, the command palette with timing windows, the end-of-class report, star ratings, belt tests, dojo growth, command unlocks, tournament mode.
+- In: the six class phases, student ranks and morale, the command palette with timing windows, the end-of-class report, star ratings, belt tests, dojang growth, command unlocks, tournament mode.
 - Out (proposed): multiplayer, direct control of a fighter, other platforms, other martial arts.
 
 ### First playable (proposed)
@@ -202,17 +202,16 @@ One row of white belts, three phases (warm-up, patterns, bow-out), placeholder s
 
 ## Open questions
 
-1. Should the title keep "Dojo Sensei"? Both words are Japanese, while taekwondo is Korean; the equivalents are dojang and sabum (recalled, not checked).
-2. Are "Attention" and "Charyut!" one command or two?
-3. Does the player build the phase sequence before class, or choose each phase live?
-4. How long is a class in real time?
-5. Does the belt ladder follow a particular school's colors?
-6. What is tournament mode: the player's students competing, or a scored demonstration?
-7. Is the repository private or public?
+1. Are "Attention" and "Charyut!" one command or two?
+2. Does the player build the phase sequence before class, or choose each phase live?
+3. How long is a class in real time?
+4. Does the belt ladder follow a particular school's colors?
+5. What is tournament mode: the player's students competing, or a scored demonstration?
+6. Is the repository private or public?
 
 ## Code
 
-No repository yet. It will be created at `mknepprath/dojo-sensei`; private or public is undecided.
+No repository yet. It will be created at `mknepprath/dojang-sabum`; private or public is undecided.
 
 ## Status
 
