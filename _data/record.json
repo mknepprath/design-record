@@ -963,6 +963,17 @@
     ]
   },
   {
+    "path": "projects/dojo-sensei.md",
+    "kind": "project",
+    "layer": "project",
+    "title": "Dojo Sensei",
+    "status": "idea",
+    "owner": "Michael Knepprath",
+    "date": "2026-12-15",
+    "projects": [],
+    "backlinks": []
+  },
+  {
     "path": "projects/duck-pond.md",
     "kind": "project",
     "layer": "project",
